@@ -1,13 +1,13 @@
 <h1 align="center">Hi, I'm Dhruv👋</h1>
-<h3 align="center">A passionate Data Scientist from India</h3>
+<h3 align="center">A passionate AI Engineer from India</h3>
 
-- 🔭 **I am working as an R&D intern building an AI system to assist the customer service team in streamlining and automating the approval process for virtual phone numbers with fraudulent entry detection mechanisms.**
+- 🔭 **I am working as an AI Engineer working on VLMs and Vision Models.**
 
 - 🌱 **Actively exploring DevOps, MLOps and LLMOps.**
 
 - 👯 **I am looking to collaborate with other AI Engineers, Data Scientists, Machine Learning Engineers, and MLOps Engineers to enhance my knowledge about building effective AI systems.**
 
-- 🤝 **I am looking forward to helping build and understanding AI systems which can be integrated into existing extendible systems.**
+- 🤝 **I am looking forward to helping build and understand AI systems which can be integrated into existing extendible systems.**
 
 - 👨‍💻 All of my projects are available at [GitHub](https://github.com/gandhidhruv2003)
 
