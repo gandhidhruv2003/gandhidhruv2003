@@ -1,19 +1,19 @@
 <h1 align="center">Hi, I'm Dhruv👋</h1>
 <h3 align="center">A passionate AI Engineer from India</h3>
 
-- 🔭 **I am working as an AI Engineer working on VLMs and Vision Models.**
+- 🔭 **I am working as an AI Engineer working on VLMs and Vision Applications.**
 
-- 🌱 **Actively exploring DevOps, MLOps and LLMOps.**
+- 🌱 **Actively exploring Agentic AI.**
 
-- 👯 **I am looking to collaborate with other AI Engineers, Data Scientists, Machine Learning Engineers, and MLOps Engineers to enhance my knowledge about building effective AI systems.**
+- 👯 **I am looking to collaborate with other AI Engineers, Data Scientists, Machine Learning Engineers, and MLOps Engineers to enhance my knowledge of building effective AI systems.**
 
-- 🤝 **I am looking forward to helping build and understand AI systems which can be integrated into existing extendible systems.**
+- 🤝 **I am looking forward to helping build and understand AI systems which can be integrated into existing extensible systems.**
 
 - 👨‍💻 All of my projects are available at [GitHub](https://github.com/gandhidhruv2003)
 
 - 📝 I regularly write articles on [Medium](https://medium.com/@gandhi.dhruv2003)
 
-- 📫 How to reach me [LinkedIn](https://www.linkedin.com/in/dhruv-gandhi-76429b230)
+- 📫 How to reach me: [LinkedIn](https://www.linkedin.com/in/dhruv-gandhi-76429b230)
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
